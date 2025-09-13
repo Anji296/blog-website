@@ -1,0 +1,12 @@
+/* src/pages/Admin/Admin.css */
+.quill {
+  margin-bottom: 50px;
+}
+
+.ql-container {
+  min-height: 200px;
+}
+
+.ql-editor {
+  min-height: 200px;
+}

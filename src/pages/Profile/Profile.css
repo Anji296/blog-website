@@ -1,0 +1,17 @@
+/* src/pages/Profile/Profile.css */
+/* Custom styles for profile page */
+.profile-stats {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.profile-stat-item {
+  text-align: center;
+  cursor: pointer;
+}
+
+.profile-stat-item:hover {
+  opacity: 0.8;
+}

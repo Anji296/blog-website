@@ -1,0 +1,6 @@
+/* src/pages/Notifications/Notifications.css */
+/* Custom styles for notifications page */
+.notification-list {
+  max-height: 600px;
+  overflow-y: auto;
+}

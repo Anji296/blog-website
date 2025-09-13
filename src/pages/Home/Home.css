@@ -1,0 +1,17 @@
+/* src/pages/Home/Home.css */
+.posts-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.stories-container {
+  display: flex;
+  overflow-x: auto;
+  padding-bottom: 16px;
+  margin-bottom: 16px;
+  scrollbar-width: none; /* Firefox */
+}
+
+.stories-container::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge */
+}
